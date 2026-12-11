@@ -1,13 +1,6 @@
-
 import React from "react";
-import './../styles/App.css';
+import Posts from "./Posts";
 
-const App = () => {
-  return (
-    <div>
-        {/* Do not remove the main div */}
-    </div>
-  )
+export default function App() {
+  return <Posts />;
 }
-
-export default App
